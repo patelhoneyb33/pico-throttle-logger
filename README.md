@@ -22,10 +22,13 @@ Each row in `flight.csv` has four columns:
 | `throttle_pct` | Throttle position, 0–100                     |
 | `event`        | Press flag (`CHECK`) or blank                |
 
-Example:
+Example rows:
+​```
+t_s,temp_c,throttle_pct,event
 1.0,14.6,22,
 2.0,15.6,23,
 3.0,18.1,22,CHECK
 4.0,19.7,22,
 5.0,17.4,21,
 6.0,19.7,22,
+​```
